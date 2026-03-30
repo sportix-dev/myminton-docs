@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: default
 title: 마이민턴 가이드
 ---
 
