@@ -3,3 +3,6 @@ description: 배드민턴 레슨 & 경기 매칭 플랫폼 마이민턴 코치 �
 theme: minima
 url: "https://sportix-dev.github.io"
 baseurl: "/myminton-docs"
+
+# 네비게이션 링크 비활성화
+header_pages: []
