@@ -1,8 +1,10 @@
-title: 마이민턴 코치 가이드
-description: 배드민턴 레슨 & 경기 매칭 플랫폼 마이민턴 코치 사용 가이드
+title: 마이민턴 가이드
+description: 배드민턴 레슨 & 경기 매칭 플랫폼 마이민턴 사용 가이드
 theme: minima
 url: "https://sportix-dev.github.io"
 baseurl: "/myminton-docs"
 
-# 네비게이션 링크 비활성화
-header_pages: []
+# 네비게이션 메뉴
+header_pages:
+  - docs/coach.md
+  - docs/user.md

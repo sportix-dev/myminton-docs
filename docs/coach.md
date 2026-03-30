@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 마이민턴 코치 가이드
+nav_order: 1
 ---
 
 # 🏸 마이민턴 코치 가이드
